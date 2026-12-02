@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# build output (the exe is attached to GitHub releases instead)
+build/
+release/*.exe
+
+# videos and renders (attached to releases; regenerate with tools/)
+demo/*.mp4
+demo/*.png
+demo/*.json
+demo/still_*
+demo/linkedin_post.md
+
+# Remotion promo
+promo/node_modules/
+promo/out/
+promo/public/footage/

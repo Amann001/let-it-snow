@@ -1,0 +1,36 @@
+LET IT SNOW - a living winter desktop for Windows 10/11
+=======================================================
+
+INSTALL
+1. Download LetItSnow.exe and double-click it. Nothing gets installed.
+2. Windows may show "Windows protected your PC" because the app isn't code-signed.
+   Click "More info", then "Run anyway".
+3. On first start it sets a winter wallpaper (your current one is backed up) and
+   shows a short notification. Press Win + D to see your desktop.
+
+It only appears on your desktop. As soon as you open or switch to an app it
+fades out and stops using your CPU.
+
+THINGS TO TRY
+- Hold Alt and move the mouse          roll a snowball (it grows as it rolls)
+- Let go of Alt over another ball      stack it into a snowman of any height
+- Alt + click your snowman             change its hat
+- Click a gift box by the cabin        take out a string of lights
+- ... then click along a tree          hang them (click the box again or press Esc to finish)
+- Shift + click                        throw a snowball
+- Ctrl + move the mouse                draw glowing frost
+- Click a shooting star                make a wish
+- Hover the owl, the trees, the cabin, the moon and the animals
+- Shake the mouse                      a gust of wind
+- Deep snow? Click the snow plow peeking in at the right edge (or Ctrl + Alt + P)
+- Ctrl + Alt + S                       pause or resume
+
+Right-click the snowflake icon near the clock for all settings: snow amount,
+wildlife, northern lights, ice cursor, "Start with Windows", and more.
+
+UNINSTALL
+1. Right-click the snowflake icon and untick "Winter wallpaper". Your old wallpaper comes back.
+2. Untick "Start with Windows" if you turned it on, then choose Quit.
+3. Delete LetItSnow.exe, and the folder ".letitsnow" in your user folder (C:\Users\<you>\.letitsnow).
+
+Performance: about 1-3% CPU while you're looking at the desktop; 0% while you work.
