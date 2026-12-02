@@ -72,3 +72,7 @@ The promo video is a [Remotion](https://www.remotion.dev) project in `promo/`. I
 rendered from the real app with `tools/render_demo.py --clean --scale 1.6` into `promo/public/footage/`.
 
 Built with Python, PyQt6 and NumPy.
+
+## License
+
+[MIT](LICENSE): free to use, modify and share.
